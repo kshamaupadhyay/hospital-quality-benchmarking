@@ -1,0 +1,56 @@
+facility_id,facility_name,city,ownership,star_rating,benchmark_measures_reported,avg_pct_better_than_us,cms_better_count,cms_worse_count,review_flag
+220075,MASSACHUSETTS EYE AND EAR INFIRMARY -,BOSTON,Voluntary non-profit - Private,,1,88.3,0,0,Insufficient data
+220119,BRIGHAM AND WOMEN FAULKNER HOSPITAL,JAMAICA PLAIN,Voluntary non-profit - Private,5,11,83.1,0,0,No flags
+220071,MASSACHUSETTS GENERAL HOSPITAL,BOSTON,Voluntary non-profit - Private,5,14,77.8,0,0,No flags
+220108,BETH ISRAEL DEACONESS HOSPITAL - MILTON,MILTON,Government - Federal,4,11,74.7,0,0,No flags
+220101,NEWTON-WELLESLEY HOSPITAL,NEWTON,Voluntary non-profit - Private,5,12,74.2,1,0,No flags
+220088,NEW ENGLAND BAPTIST HOSPITAL,BOSTON,Voluntary non-profit - Private,5,3,70.9,0,0,No flags
+220110,BRIGHAM AND WOMEN'S HOSPITAL,BOSTON,Voluntary non-profit - Private,5,14,68.6,0,0,No flags
+220105,WINCHESTER HOSPITAL,WINCHESTER,Voluntary non-profit - Private,3,11,64.8,0,0,No flags
+220083,BETH ISRAEL DEACONESS HOSPITAL - NEEDHAM,NEEDHAM,Voluntary non-profit - Private,5,8,64.0,0,0,No flags
+220002,MOUNT AUBURN HOSPITAL,CAMBRIDGE,Voluntary non-profit - Private,4,14,62.9,0,0,No flags
+220171,"LAHEY HOSPITAL & MEDICAL CENTER, BURLINGTON",BURLINGTON,Voluntary non-profit - Private,4,14,61.6,0,0,No flags
+220036,BOSTON MEDICAL CENTER-BRIGHTON,BRIGHTON,Proprietary,3,13,59.5,0,0,No flags
+220086,BETH ISRAEL DEACONESS MEDICAL CENTER,BOSTON,Voluntary non-profit - Private,3,14,56.6,0,0,No flags
+220035,NORTH SHORE MEDICAL CENTER -,SALEM,Voluntary non-profit - Private,5,12,56.3,0,0,No flags
+220074,SOUTHCOAST HOSPITALS GROUP,FALL RIVER,Voluntary non-profit - Private,4,14,55.9,0,0,No flags
+220163,UMASS MEMORIAL MEDICAL CENTER/UNIVERSITY CAMPUS,WORCESTER,Voluntary non-profit - Private,3,14,55.8,0,0,No flags
+220176,ST VINCENT HOSPITAL,WORCESTER,Proprietary,2,14,55.4,0,0,No flags
+220065,BAYSTATE NOBLE HOSPITAL,WESTFIELD,Voluntary non-profit - Private,2,8,55.3,0,0,No flags
+220090,MILFORD REGIONAL MEDICAL CENTER,MILFORD,Voluntary non-profit - Other,4,12,54.2,0,0,No flags
+220008,STURDY MEMORIAL HOSPITAL,ATTLEBORO,Voluntary non-profit - Other,3,11,53.9,0,0,No flags
+220175,METROWEST MEDICAL CENTER,FRAMINGHAM,Voluntary non-profit - Private,1,11,53.5,0,0,No flags
+220060,BETH ISRAEL DEACONESS HOSPITAL PLYMOUTH,PLYMOUTH,Voluntary non-profit - Private,4,12,53.1,0,0,No flags
+220030,BAYSTATE WING HOSPITAL,PALMER,Voluntary non-profit - Other,4,9,52.5,0,0,No flags
+220033,NORTHEAST HOSPITAL CORPORATION,BEVERLY,Voluntary non-profit - Private,3,12,52.3,0,0,No flags
+220031,BOSTON MEDICAL CENTER,BOSTON,Voluntary non-profit - Private,3,14,51.8,0,0,No flags
+220049,MARLBOROUGH HOSPITAL,MARLBOROUGH,Voluntary non-profit - Private,2,12,50.8,0,0,No flags
+220084,EMERSON HOSPITAL -,W CONCORD,Voluntary non-profit - Private,5,11,50.6,0,0,No flags
+220046,BERKSHIRE MEDICAL CENTER,PITTSFIELD,Voluntary non-profit - Other,4,11,50.0,0,0,No flags
+220011,CAMBRIDGE HEALTH ALLIANCE,CAMBRIDGE,Government - Local,3,12,49.6,0,0,No flags
+220116,TUFTS MEDICAL CENTER,BOSTON,Voluntary non-profit - Private,2,14,49.6,0,1,Review
+220052,SIGNATURE HEALTHCARE BROCKTON HOSPITAL,BROCKTON,Voluntary non-profit - Other,3,12,48.3,0,0,No flags
+220111,GOOD SAMARITAN MEDICAL CENTER,BROCKTON,Proprietary,2,12,48.0,0,0,No flags
+220016,BAYSTATE FRANKLIN MEDICAL CENTER,GREENFIELD,Voluntary non-profit - Private,3,8,45.6,0,0,No flags
+220135,FALMOUTH HOSPITAL,FALMOUTH,Voluntary non-profit - Private,4,12,45.2,0,0,No flags
+220001,UMASS MEMORIAL HEALTHALLIANCE HOSPITALS,LEOMINSTER,Voluntary non-profit - Other,3,12,44.5,0,0,No flags
+220177,NANTUCKET COTTAGE HOSPITAL,NANTUCKET,Voluntary non-profit - Private,3,4,44.2,0,0,No flags
+220029,ANNA JAQUES HOSPITAL,NEWBURYPORT,Voluntary non-profit - Private,3,12,43.8,0,0,No flags
+220070,MELROSEWAKEFIELD HEALTHCARE,MELROSE,Voluntary non-profit - Private,3,10,42.8,0,0,No flags
+220020,SAINT ANNE'S HOSPITAL,FALL RIVER,Proprietary,3,12,42.1,0,0,No flags
+220015,"COOLEY DICKINSON HOSPITAL INC,THE",NORTHAMPTON,Voluntary non-profit - Private,2,11,41.4,0,1,Review
+220066,MERCY MEDICAL CTR,SPRINGFIELD,Voluntary non-profit - Private,2,12,40.0,0,0,No flags
+220073,BROWN UNIVERSITY HEALTH MORTON HOSPITAL,TAUNTON,Proprietary,1,11,39.5,0,0,No flags
+220095,HEYWOOD HOSPITAL -,GARDNER,Voluntary non-profit - Private,2,10,38.7,0,0,No flags
+220080,HOLY FAMILY HOSPITAL,METHUEN,Proprietary,2,12,38.3,0,0,No flags
+220100,SOUTH SHORE HOSPITAL,SOUTH WEYMOUTH,Voluntary non-profit - Private,2,12,38.0,0,0,No flags
+220063,LOWELL GENERAL HOSPITAL,LOWELL,Voluntary non-profit - Private,2,12,37.9,0,0,No flags
+220012,CAPE COD HOSPITAL,HYANNIS,Voluntary non-profit - Private,2,14,33.5,0,0,No flags
+220019,UMASS MEMORIAL HEALTH - HARRINGTON HOSPITAL,SOUTHBRIDGE,Voluntary non-profit - Private,3,8,31.1,0,0,No flags
+220024,HOLYOKE MEDICAL CENTER,HOLYOKE,Voluntary non-profit - Private,4,12,30.3,0,0,No flags
+220077,BAYSTATE MEDICAL CENTER,SPRINGFIELD,Voluntary non-profit - Private,2,14,30.1,0,1,Review
+220010,MERRIMACK HEALTH LAWRENCE HOSPITAL,LAWRENCE,Voluntary non-profit - Private,2,12,28.6,0,0,No flags
+220062,ADCARE HOSPITAL OF WORCESTER INC,WORCESTER,Proprietary,,0,,0,0,Insufficient data
+220017,CARNEY HOSPITAL,BOSTON,Proprietary,,0,,0,0,Insufficient data
+220126,NORWOOD HOSPITAL,NORWOOD,Proprietary,,0,,0,0,Insufficient data
+220098,NASHOBA VALLEY MEDICAL CENTER,AYER,Proprietary,,0,,0,0,Insufficient data

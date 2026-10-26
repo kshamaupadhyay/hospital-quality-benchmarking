@@ -1,0 +1,15 @@
+domain,measure_id,measure_name,us_hospitals_reporting,us_p25,us_median,us_p75,ma_hospitals_reporting,ma_median,ma_minus_us
+Complications,COMP_HIP_KNEE,Rate of complications for hip/knee replacement patients,1566,3.6,4.1,4.7,43,4.0,-0.1
+Mortality,MORT_30_AMI,Death rate for heart attack patients,1842,11.1,11.8,12.6,43,11.7,-0.1
+Mortality,MORT_30_CABG,Death rate for CABG surgery patients,861,1.9,2.3,2.8,13,2.2,-0.1
+Mortality,MORT_30_COPD,Death rate for COPD patients,2265,7.6,8.5,9.5,47,7.5,-1.0
+Mortality,MORT_30_HF,Death rate for heart failure patients,2570,9.7,10.9,12.2,49,9.8,-1.1
+Mortality,MORT_30_PN,Death rate for pneumonia patients,2720,13.4,14.9,16.7,49,13.3,-1.6
+Mortality,MORT_30_STK,Death rate for stroke patients,2331,10.2,11.6,13.2,48,11.65,0.05
+Patient Safety,PSI_90,CMS Medicare PSI 90: Patient safety and adverse events composite,2801,0.89,0.96,1.05,50,0.99,0.03
+Readmission,READM_30_AMI,Acute Myocardial Infarction (AMI) 30-Day Readmission Rate,1895,13.9,14.3,14.9,34,14.55,0.25
+Readmission,READM_30_CABG,Rate of readmission for CABG,938,10.1,10.9,12.0,13,10.8,-0.1
+Readmission,READM_30_COPD,Rate of readmission for chronic obstructive pulmonary disease (COPD) patients,2615,19.3,19.8,20.5,48,20.15,0.35
+Readmission,READM_30_HF,Heart failure (HF) 30-Day Readmission Rate,2713,20.5,21.3,22.2,49,21.9,0.6
+Readmission,READM_30_HIP_KNEE,Rate of readmission after hip/knee replacement,1565,5.4,5.8,6.2,42,5.7,-0.1
+Readmission,READM_30_PN,Pneumonia (PN) 30-Day Readmission Rate,2802,16.6,17.3,18.0,49,18.0,0.7

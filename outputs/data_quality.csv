@@ -1,0 +1,16 @@
+check_id,severity,description,failing_rows,status
+HOSP_ID_UNIQUE,critical,Each facility ID appears once in dim_hospital,0,PASS
+HOSP_ID_FORMAT,critical,Facility IDs are 6-character CMS Certification Numbers,0,PASS
+STATE_VALID,critical,State codes are 2 uppercase letters,0,PASS
+STAR_RANGE,critical,Star ratings are 1-5 when present,0,PASS
+STAR_UNPARSED,critical,Every star rating is either a number or 'Not Available',0,PASS
+FACT_ORPHAN,critical,Every score row links to a hospital in dim_hospital,0,PASS
+FACT_DUPLICATE,critical,One row per facility and measure,0,PASS
+ROWCOUNT_RECONCILES,critical,Fact rows equal raw rows loaded (no rows dropped or duplicated),0,PASS
+SCORE_UNPARSED,critical,Every score is either numeric or 'Not Available',0,PASS
+COMPARISON_MAPPED,critical,Every 'Compared to National' label maps to a standard category,0,PASS
+PERIOD_ORDER,critical,Measurement period start is before end,0,PASS
+DENOM_NONNEGATIVE,critical,Denominators are not negative,0,PASS
+CI_BRACKETS_SCORE,warning,Score lies within its lower and higher estimate,0,PASS
+RATE_RANGE,warning,Readmission and mortality rates are between 0 and 100,0,PASS
+SCORE_WITHOUT_COMPARISON,info,Rows with a score but no CMS national comparison (count for context),43489,INFO
