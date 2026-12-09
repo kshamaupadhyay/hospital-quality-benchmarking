@@ -100,4 +100,4 @@ Keep the data dictionary definitions available in tooltips, so clinical and admi
 
 ---
 
-Built by [Kshama Upadhyay](https://github.com/Kshama16).
+Built by [Kshama Upadhyay](https://github.com/kshamaupadhyay).
